@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de pedido</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Registro de pedido</h1>
+
+    <form id="formularioPedido">
+      <label for="cliente">Nombre del cliente</label>
+      <input type="text" id="cliente" placeholder="Ej.: Ana Torres" required>
+
+      <label for="producto">Producto</label>
+      <input type="text" id="producto" placeholder="Ej.: Cuaderno" required>
+
+      <label for="cantidad">Cantidad</label>
+      <input type="number" id="cantidad" min="0.01" step="any" required>
+
+      <label for="precioUnitario">Precio unitario (S/)</label>
+      <input type="number" id="precioUnitario" min="0.01" step="0.01" required>
+
+      <button type="submit">Registrar pedido</button>
+    </form>
+
+    <section id="resultado" class="resultado oculto"></section>
+  </main>
+
+  <script src="apps.js"></script>
+</body>
+</html>
